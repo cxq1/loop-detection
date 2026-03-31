@@ -1,0 +1,83 @@
+# ==============================================
+# 终极屏蔽：只保留代码文件，其他全部忽略
+# ==============================================
+
+# 1. 先忽略所有文件和文件夹
+*
+!*/
+
+# 2. 白名单：只允许【代码文件】
+!*.py
+!*.m
+!*.cpp
+!*.h
+!*.hpp
+!*.c
+!*.cc
+!*.cu
+!*.sh
+!*.bash
+!*.bat
+!*.cmd
+!*.cmake
+!*.js
+!*.ts
+!*.java
+!*.go
+!*.rs
+!*.rb
+!*.php
+!*.pl
+
+# 3. 必须保留 gitignore 本身
+!.gitignore
+
+# 4. 强制屏蔽所有大文件/数据集/文档（双重保险）
+*.md
+*.txt
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.pdf
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.pcd
+*.ply
+*.bin
+*.npy
+*.npz
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.jpg
+*.png
+*.gif
+*.svg
+*.log
+
+# 5. 屏蔽所有文件夹（数据集、缓存、模型、输出）
+data/
+dataset/
+datasets/
+logs/
+checkpoint/
+checkpoints/
+models/
+weights/
+output/
+result/
+results/
+tmp/
+temp/
+cache/
+venv/
+env/
+__pycache__/
+.idea/
+.vscode/
